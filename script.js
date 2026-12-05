@@ -121,7 +121,7 @@ console.table(nombreDeVolsParAvion())
 
 // =====================================================
 // Questions de recul (réponds en commentaire ici)
-// 1.
-// 2.
-// 3.
+// 1. Non, car on utilise .map() donc tous les avions apparaissent dans le résultat, même ceux qui n'ont pas de vols.
+// 2. La question 3 est plsu simple que se soit en SQL ou en JS. Mais le SQL reste plus simple car en JS, il y a des étapes en plus et il y a des fonctions en SQL qui n'existent pas en JS.
+// 3. Avec un million de vols, ça fait des millions de comparaisons à faire donc l'exécution du programme deviendra plus lente.
 // =====================================================
